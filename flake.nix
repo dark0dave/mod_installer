@@ -32,6 +32,7 @@
                 cargo-shear
                 clippy
                 codespell
+                editorconfig-checker
                 git
                 hk
                 nil

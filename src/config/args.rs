@@ -51,7 +51,8 @@ pub struct Normal {
   #[clap(env, short, long, value_parser = parse_absolute_path, required = true)]
   pub game_directory: PathBuf,
 
-  /// Instead of operating on an existing directory, create a new one with this flag as its name and then copy the original contents into it.
+  /// Instead of operating on an existing directory, create a new one
+  /// with this flag as its name and then copy the original contents into it.
   #[clap(env, long, short = 'n', required = false)]
   pub generate_directory: Option<PathBuf>,
 
@@ -266,7 +267,7 @@ pub struct BatchOptions {
         default_value_t = false,
         conflicts_with = "check_last_installed",
         value_parser = BoolishValueParser::new(),
-   )]
+  )]
   pub batch_mode: bool,
 
   /// Batch size

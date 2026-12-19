@@ -6,11 +6,6 @@
 [![](https://img.shields.io/github/actions/workflow/status/dark0dave/mod_installer/main.yaml?style=for-the-badge)](https://github.com/dark0dave/mod_installer/actions/workflows/main.yaml)
 [![](https://img.shields.io/github/license/dark0dave/mod_installer?style=for-the-badge)](./LICENSE)
 
-      /\/\   ___   __| | (_)_ __  ___| |_ __ _| | | ___ _ __
-     /    \ / _ \ / _` | | | '_ \/ __| __/ _` | | |/ _ \ '__|
-    / /\/\ \ (_) | (_| | | | | | \__ \ || (_| | | |  __/ |
-    \/    \/\___/ \__,_| |_|_| |_|___/\__\__,_|_|_|\___|_|
-
 The Infinity Engine Mod Installer is a tool designed to automate the installation of mods for Infinity Engine games such as Baldur's Gate, Icewind Dale, and Planescape: Torment. It uses a file called "weidu.log" to determine which mods to install and how to install them.
 
 ## Usage
